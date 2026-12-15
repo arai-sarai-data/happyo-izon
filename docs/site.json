@@ -1,0 +1,35 @@
+{
+ "repo": "arai-sarai-data/happyo-izon",
+ "title": "発表依存度",
+ "title_en": "How Much News Is Just the Press Release?",
+ "short": "発表依存度",
+ "short_en": "How Much News Is Just the Press Release?",
+ "tagline": "ニュースの文章は、役所の報道発表とどれだけ同じなのか。各省庁の発表と各報道機関の配信記事の要約を毎日突き合わせ、一致率を報道機関ごとに測ります。",
+ "tagline_en": "How much of Japan's news repeats government press releases word for word? Ministry releases and news feeds compared every day, by outlet.",
+ "color": "#862e9c",
+ "hashtags": [
+  "記者クラブ",
+  "報道"
+ ],
+ "langs": [
+  "ja",
+  "en",
+  "zh",
+  "ko",
+  "es"
+ ],
+ "search": {
+  "placeholder": "見出し・報道機関・省庁で検索",
+  "placeholder_en": "Search"
+ },
+ "about": {
+  "what": "各省庁が公開している報道発表のRSSと本文、各報道機関が公開しているRSS（見出しと要約）を毎日集め、同じ日前後の発表と記事の組み合わせについて、記事の要約の文字の並び（8文字単位）が発表の本文にどれだけ含まれているかを測ります。",
+  "method": "一致率＝記事の要約の8文字の並びのうち、対応する発表の本文に含まれるものの割合。発表と記事の対応づけは、日付（前後2日）と固有の語の重なりで行い、一致率が最も高い発表を選びます。記事の本文は取得しません（RSSで配信されている見出しと要約だけを使います）。",
+  "notes": [
+   "発表の内容を正確に伝えるために同じ表現を使うことは、それ自体は問題ではありません。",
+   "記事の要約・見出しの全文は掲載しません。一致率と記事へのリンク、取得時刻、取得した文字列の指紋（SHA-256）、インターネットアーカイブ（Wayback Machine）の保存先だけを残します。",
+   "RSSで要約を配信していない報道機関は対象にできません。"
+  ]
+ },
+ "contact": "arai-sarai-data@proton.me"
+}
